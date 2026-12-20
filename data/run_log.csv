@@ -145,3 +145,4 @@ run_date,source,ok,detail
 2026-12-19,indicators,True,
 2026-12-19,options,True,
 2026-12-19,telegram,True,
+2026-12-21,options,True,"nifty,btc,eth,sp500_spy"
