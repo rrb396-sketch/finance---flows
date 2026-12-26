@@ -156,3 +156,8 @@ run_date,source,ok,detail
 2026-12-25,options,True,"nifty,btc,eth,sp500_spy"
 2026-12-26,daily_fii_dii,True,24-Dec-2026
 2026-12-26,options,True,"nifty,btc,eth,sp500_spy"
+2026-12-26,nse_fii_dii,True,
+2026-12-26,nsdl_fpi,True,
+2026-12-26,indicators,True,
+2026-12-26,options,True,
+2026-12-26,telegram,True,
