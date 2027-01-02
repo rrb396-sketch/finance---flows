@@ -172,3 +172,8 @@ run_date,source,ok,detail
 2027-01-01,options,True,"nifty,btc,eth,sp500_spy"
 2027-01-02,daily_fii_dii,True,01-Jan-2027
 2027-01-02,options,True,"nifty,btc,eth,sp500_spy"
+2027-01-02,nse_fii_dii,True,
+2027-01-02,nsdl_fpi,False,ValueError: no monthly rows found in NSDL page (layout may have changed)
+2027-01-02,indicators,True,
+2027-01-02,options,True,
+2027-01-02,telegram,True,
